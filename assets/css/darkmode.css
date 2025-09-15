@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap'); 
+body{ 
+  font-family: Roboto Condensed, sans-serif ; 
+  background-color: rgb(62, 62, 86); }
+
+
+
+#slider {
+  display: none;
+}
+
+label img.dark {
+  display: block;
+  width: 20vw;
+  height: 10vw;
+  cursor: pointer;
+}
+label img.light {
+  display: none;
+  width: 20vw;
+  height: 10vw;
+  cursor: pointer;
+}
+
+
+#slider:checked + label img.dark {
+  display: none;
+}
+#slider:checked + label img.light {
+  display: block;
+}
+
+.page {
+
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  height: 167vw;
+}
+#slider:checked ~ .page {
+  background-color: black;
+  color: white;
+}
+
+

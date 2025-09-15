@@ -1,0 +1,91 @@
+
+
+#header2 {
+      display: flex;
+      position: relative;
+      align-items: center; 
+      margin-top: 8vw;
+      gap: 20vw; /* plads mellem tekst and knap */
+      background-color: green;
+      padding: 10px 20px;
+      border-radius:0;
+    }
+
+header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    /* Rund button styling */
+#add {
+      font-size: 1.5rem;
+      width: 30vw;
+      size: 100px;
+      font-size: 100px;
+      background-color: green;
+      color: white;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+.add:hover {
+      background-color: #555;
+      transform: scale(1.1);
+    }
+
+
+
+ #list {
+     
+   border: 1px solid #ccc;
+   border-radius: 5px;
+   padding: 10px;
+   
+   width: 200px;
+  
+   
+   
+  }
+  
+  #nyListe {
+    position: absolute;
+    background-color: green;
+    border-radius: 10px;
+    margin-top: 10vw; 
+    width: 20vw;
+    height: 10vw;
+    margin-top: 40vw;
+    padding-left: 0.5vw;
+    cursor: pointer; 
+  }
+  
+  #itemInput{
+    margin-left: 10vw;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  #list{
+    overflow-y: auto;    
+    margin-left: 10vw;
+  height: 70vw;
+  list-style: none;
+  text-align: center;
+  border: solid 5px black;
+  border-radius: 10px ;
+}
+
+#list:hover{
+   background-color: #555;
+   transform: scale(1.1);
+}
+
+#addBtn{
+  border-radius: 10px;
+  background-color: green;
+  color: white;
+}
